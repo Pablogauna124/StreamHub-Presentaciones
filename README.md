@@ -1,19 +1,20 @@
 # StreamHub — Presentaciones
 
-Repositorio público exclusivo para los videos de presentación de StreamHub.
+Repositorio público para publicar el video de presentación de StreamHub.
 
-## Estructura
+## Cómo cambiar el video
 
-- `presentaciones.json`: configuración y calendario de campañas.
-- `videos/presentacion_base.mp4`: presentación habitual.
-- `videos/`: videos temáticos por fecha o acontecimiento.
+1. Abrí la carpeta `videos` de este repositorio.
+2. Subí un archivo llamado exactamente `presentacion.mp4`.
+3. Si ya existe, reemplazalo por el nuevo video.
 
-## Funcionamiento
+No hay que editar configuraciones, JSON, fechas ni calendarios.
 
-StreamHub consulta `presentaciones.json` al iniciar. Descarga el video correspondiente si hay una versión nueva y lo guarda localmente. Si no hay conexión o falla la descarga, conserva y reproduce el último video válido; la presentación incluida en la APK queda como respaldo inicial.
+## Funcionamiento en StreamHub
 
-## Fechas
+- Si existe `videos/presentacion.mp4`, la aplicación descarga y utiliza esa presentación.
+- Si todavía no existe, utiliza el video predeterminado incluido en la APK.
+- Si no hay Internet o falla una descarga, conserva el último video remoto válido. Si nunca descargó uno, utiliza el video incluido en la APK.
+- La aplicación comprueba si hay una versión nueva al iniciar y la descarga en segundo plano; el video actualizado se utiliza desde el siguiente inicio.
 
-Las fechas del calendario se interpretan en la zona horaria local del dispositivo. Los intervalos `desde` y `hasta` son inclusivos.
-
-No subir aquí listas M3U, credenciales ni datos privados de canales.
+No subir aquí listas M3U, URLs privadas de canales, credenciales ni otros datos sensibles.
